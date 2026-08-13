@@ -1,0 +1,29 @@
+{
+  "eventType": "COMPLETE",
+  "eventTime": "2026-08-13T00:00:00Z",
+  "run": {
+    "runId": "bootstrap-career-vision",
+    "facets": {
+      "career.flowprint": {
+        "traceId": "bootstrap-career-vision"
+      }
+    }
+  },
+  "job": {
+    "namespace": "career.modules",
+    "name": "career-vision"
+  },
+  "inputs": [
+    {
+      "namespace": "career",
+      "name": "requirements-v2"
+    }
+  ],
+  "outputs": [
+    {
+      "namespace": "career.modules",
+      "name": "image-document-analysis"
+    }
+  ],
+  "producer": "https://github.com/ndndndn1/career-vision"
+}
