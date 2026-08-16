@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.1.0",
+  "package_version": "0.2.0",
+  "repository": "flow-vision",
+  "modules": [
+    {
+      "id": "image-document-analysis",
+      "module_ref": "flow-vision/image-document-analysis@0.2.0",
+      "version": "0.2.0",
+      "schema_version": "1.1.0",
+      "entrypoint": "POST /v1/run",
+      "input_ports": {
+        "type": "object",
+        "properties": {
+          "pixels": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      },
+      "output_ports": {
+        "type": "object",
+        "properties": {
+          "width": {
+            "type": "integer"
+          },
+          "height": {
+            "type": "integer"
+          },
+          "mean_intensity": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "word_count": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": true,
+        "required": [
+          "width",
+          "height",
+          "mean_intensity",
+          "word_count"
+        ]
+      },
+      "schema_hash": "sha256:d80eebb132d0e7ad2955b23bf8e0810a0007ed0047eb7d4cdcfc28adbba5cbe1"
+    }
+  ]
+}

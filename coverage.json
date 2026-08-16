@@ -1,7 +1,7 @@
 {
-  "corpus_snapshot": "corpus-f699e281f16de870",
+  "source": "generated-contract-catalog",
   "capabilities": [
     "image-document-analysis"
   ],
-  "raw_requirement_text": false
+  "private_source_data": false
 }
